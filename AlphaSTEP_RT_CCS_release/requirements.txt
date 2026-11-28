@@ -1,0 +1,24 @@
+# AlphaSTEP RT/CCS dependencies (Python 3.12). Install with: pip install -r requirements.txt
+# Tested with these versions (see README, "Installation").
+# torch is installed by the line below on every platform. On Linux this PyPI build
+# already supports NVIDIA GPUs; on Windows it is CPU-only. For an NVIDIA GPU on
+# Windows, install the CUDA build of torch first and then this file:
+#   pip install torch==2.12.1 --index-url https://download.pytorch.org/whl/cu130
+#   pip install -r requirements.txt
+# Only the direct dependencies are pinned; requirements-lock.txt lists every package
+# of the tested Linux environment.
+torch==2.12.1
+lightning==2.6.5
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.9.0
+scipy==1.17.1
+joblib==1.5.3
+matplotlib==3.11.1
+openpyxl==3.1.5
+tqdm==4.68.3
+# AlphaPeptDeep baseline (steps 05-06); alphabase is a dependency of peptdeep:
+peptdeep==1.5.0
+alphabase==1.9.0
+# ESM2 features (optional step 07); transformers is also a dependency of peptdeep:
+transformers==5.12.1

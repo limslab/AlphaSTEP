@@ -1,0 +1,17 @@
+# AlphaSTEP dependencies (Python 3.12). Install with: pip install -r requirements.txt
+# Tested with exactly these versions on Windows 11 and Linux (see README, "Installation").
+# torch is installed by the line below on every platform. On Linux this PyPI build
+# already supports NVIDIA GPUs; on Windows it is CPU-only. For an NVIDIA GPU on
+# Windows, install the CUDA build of torch first, then run the command above:
+#   pip install torch==2.12.1 --index-url https://download.pytorch.org/whl/cu130
+torch==2.12.1
+lightning==2.6.5
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.9.0
+numba==0.66.0
+matplotlib==3.11.1
+openpyxl==3.1.5
+tqdm==4.68.3
+# Only needed for the optional ESM2 steps 07_2-08_3:
+transformers==5.12.1
